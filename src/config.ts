@@ -14,7 +14,7 @@ export const config: AppConfig = {
     subtitle: 'Arch Wizard of the Crimson Demons',
     description:
       "Megumin (めぐみん) is an Arch Wizard of the Crimson Demons in the Parallel World, and the first person to join Kazuma's party. She is one of the main heroines of KonoSuba and the protagonist of the Explosion spinoff series.",
-    imagePath: '/megumin.png',
+    imagePath: '/megumin-official.png',
     readMoreContent:
       'She is also Chomusuke’s owner. Despite being an Arch Wizard, she casts only Explosion — the single most powerful spell — which leaves her completely drained after one use. She refuses to learn anything else.',
   },
